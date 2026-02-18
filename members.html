@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Members Area - CVM</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function checkPassword() {
+var password = document.getElementById("pass").value;
+if(password === "CVM2026"){
+document.getElementById("protected").style.display = "block";
+document.getElementById("login").style.display = "none";
+} else {
+alert("Incorrect Password");
+}
+}
+</script>
+</head>
+<body>
+
+<header>
+<h1>Members Area</h1>
+</header>
+
+<section class="hero" id="login">
+<h2>Enter Password</h2>
+<input type="password" id="pass">
+<button class="button" onclick="checkPassword()">Login</button>
+</section>
+
+<section class="hero" id="protected" style="display:none;">
+<h2>Welcome CVM Members</h2>
+<p>Private announcements and resources go here.</p>
+</section>
+
+</body>
+</html>
